@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: omss22/node1
-  tag: "latest"
+  tag: "c9c43ce130b7678dce463db511b07c496842497e"
   pullPolicy: IfNotPresent
 
 containerPort: 3000
