@@ -1,4 +1,4 @@
-replicaCount: 2
+replicaCount: 45
 
 image:
   repository: omss22/node1
